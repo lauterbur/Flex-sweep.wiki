@@ -11,4 +11,6 @@ Arguments:
 
 Note: Flex-sweep separates out neutral.fv and sweep.fv into separate files for the training/testing step and a separate prediction step to calculate accuracy metrics. It does this by line number in each file, so if feature vectors were not created in a random order (for example, if the first 5,000 were complete sweeps, and the last 5,000 were incomplete sweeps), the training and hold-back prediction sets will be biased.
 
-This will create a CNN model to be used for classifying (in \<outputDir\>/\<outputDir\>Model), and classifications on the held-back prediction set (in  \<outputDir\>/\<outputDir\>Model/\<outputDir\>Predictions). These predictions can be used to calculate and plot accuracy metrics (see [Plotting](https://github.com/lauterbur/Flex-sweep/wiki/Plotting))
+Output:
++ A CNN model to be used for classifying in \<outputDir\>/\<outputDir\>Model
++ Classification data on the held-back prediction set in  \<outputDir\>/\<outputDir\>Model/\<outputDir\>Predictions). These predictions can be used to calculate and plot accuracy metrics (see [Plotting](https://github.com/lauterbur/Flex-sweep/wiki/Plotting))
