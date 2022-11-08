@@ -8,6 +8,8 @@
 + [Classifying](https://github.com/lauterbur/Flex-sweep/wiki/Classification)
 + [Plotting](https://github.com/lauterbur/Flex-sweep/wiki/Plotting)
 
+- Note that Flex-sweep currently assumes diploid individuals.
+
 ### Flex-sweep creates an important directory structure within the output directory you specify. It is important that files created by Flex-sweep stay in these locations for subsequent steps. You can provide your own data, please see the appropriate section above for how to do so.
 ```
 outputDir
