@@ -1,10 +1,11 @@
 To create the feature vectors provided to the convolutional neural network, 11 statistics are calculated for each simulation, at 21 sliding positions across the locus, and across five window sizes per position. This is a total of 1,155 statistics calculated for each simulation. Statistics and feature vectors can be created from Flex-sweep simulations, or other provided simulations.
 
 The statistics calculation and feature vector creation step is as follows:
+
 `singularity exec flex-sweep.sif python3 FlexSweep_fv.py <outputDir> <numChroms> (--numJobs <>) (--continue) (--rMap) (--keepSims) (--keepStats) (--onlyFV)`
 
 Arguments:
-+ **outputDir**: This is where Flex-sweep will look for everything.
++ **outputDir**: This is where Flex-sweep will look for everything and create its files.
 + **numChroms**: The number of simulated chromosomes.
 + **--numJobs**: optional. The number of parallel jobs to run. If not specified, will run with all cpus available (using Python multiprocessing.cpu_count()).
 + **--continue**: optional. If not specified, Flex-sweep assumes that no calculations have been performed and will start from scratch. It will **__overwrite any existing statistic and feature vector files__**. If `--continue` is provided, Flex-sweep will first look for any missing statistic files and calculate those before creating feature vectors.
