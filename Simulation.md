@@ -2,12 +2,12 @@ Flex-sweep is based on a supervised machine learning method that relies on **tra
 
 You can run simulations from Flex-sweep using discoal (Kern and Schrider 2016), or you can provide your own ms-formatted simulation files from any simulation program that suits your needs and has the ability to simulation selection, such as msprime (Baumdicker et al. 2022) or SLiM (Haller and Messer 2019). If you are providing your own simulations, each iteration should be in its own file, and neutral files should be in a separate directory from sweep files, with nothing else in each directory. As in ms (Hudson 2002) and discoal, files should have six header lines before the variant lines, as follows:
 
-`<parameters for run, or placeholder> 
+```<parameters for run, or placeholder> 
 <random_seed_1 random_seed_2 or placeholder>
 
 //
 segsites: <value>
-positions: <space-delimited positions from 0-1>`
+positions: <space-delimited positions from 0-1>```
 
 Note: **Flex-sweep currently expects 1.2 Mb regions.** The version of discoal included in the Flex-sweep singularity has been modified to allow it to generate 1.2 Mb regions.
 
