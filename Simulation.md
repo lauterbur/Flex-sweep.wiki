@@ -27,4 +27,6 @@ Arguments:
 + **--numJobs**: optional. The number of parallel jobs to run. If not specified, will run with all cpus available (using Python multiprocessing.cpu_count()). This may not be optimal - discoal can take a large amount of RAM, especially in sweep simulations and with large population sizes. You may need to tune numJobs to fit discoal within your RAM constraints.
 + **--continue**: optional. If not specified, Flex-sweep assumes that no simulations have been created so far and **_will overwrite any existing simulations and training arrays_**. If `--continue` is provided, Flex-sweep will first look for the training arrays, then for any missing or incomplete simulation files and run only those. This searching process can take a little while, but takes less time than running everything from scratch.
 
-Output files will be found in \<outputDir\>/training_data/neutral_data and \<outputDir\>/training_data/sweep_data
+Output:
++ An array of parameter values used to generate each simulation, at <outputDir>/training_data/neutral_data/array_neutral.txt and <outputDir>/training_data/sweep_data/array_sweep.txt
++ A single ms-formatted output file for each simulation, in \<outputDir\>/training_data/neutral_data and \<outputDir\>/training_data/sweep_data
