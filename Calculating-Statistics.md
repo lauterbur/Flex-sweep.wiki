@@ -13,6 +13,6 @@ Arguments:
 + **--keepStats**: optional. If specified, all intermediate statistics files will be kept after feature vectors are complete. This is useful if you are troubleshooting, but for a full run these should be deleted ASAP. If not specified, all statistic files will be deleted when the feature vectors are complete.
 + **--onlyFV**: optional. For cases when you may have all of the statistics files ready to go and just want to compile them into feature vectors.
 
-If you are providing your own training simulations, place them in <outputDir>/training_data/neutral_data and <outputDir>/training_data/sweep_data, named as neutral_data_*.out and sweep_data_*.out.
+If you are providing your own training simulations, place them in \<outputDir\>/training_data/neutral_data and \<outputDir\>/training_data/sweep_data, named as neutral_data_*.out and sweep_data_*.out.
 
 Output statistics files will be in \<outputDir\>/training_data/neutral_data/stats and \<outputDir\>/training_data/sweep_data/stats. Output feature vector files will be in \<outputDir\>/fvs.
