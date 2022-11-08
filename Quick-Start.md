@@ -6,7 +6,7 @@ To classify data using the pre-trained YRI model, download the yriModel and yriN
 `singularity exec train.sif python3 FlexSweep_classify.py myOutputDir myData --hapmap mydata.hap mydata.map --modelLoc yriModel --normLoc yriNormBins`
 
 ## Training your own model
-1. **Simulate training data**
+1. **[Simulate training data](https://github.com/lauterbur/Flex-sweep/wiki/Simulation)**
 
 `singularity exec flex-sweep.sif python3 FlexSweep_simulate.py myOutputDir myConfig.txt 12000 100 --numJobs 12`
 Note: `--numJobs` may need to be tuned to keep from overrunning the available memory since discoal can require a lot of RAM. If it fails with an out of memory error, reduce `--numJobs` and restart with `--continue`.
