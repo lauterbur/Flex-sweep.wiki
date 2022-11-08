@@ -1,7 +1,5 @@
 # Welcome to the Flex-sweep wiki!
 
-## This will provide the main documentation.
-
 + [Installation](https://github.com/lauterbur/Flex-sweep/wiki/Installation-and-requirements)
 + [Quick Start](https://github.com/lauterbur/Flex-sweep/wiki/Quick-Start)
 + [Simulation](https://github.com/lauterbur/Flex-sweep/wiki/Simulation)
