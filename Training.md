@@ -1,6 +1,7 @@
 Flex-sweep uses a convolutional neural network to classify neutral and sweep regions. It must be trained on feature vectors consisting of summary statistics (see [Calculating Statistics](https://github.com/lauterbur/Flex-sweep/wiki/Calculating-Statistics) calculated from simulated data (see [Simulation](https://github.com/lauterbur/Flex-sweep/wiki/Simulation)).
 
 The training step is as follows:
+
 `singularity exec train.sif python3 FlexSweep_train.py <outputDir> (--fvLoc <path>) (--fvSplit 10000 80) (--continue)`
 
 Arguments:
