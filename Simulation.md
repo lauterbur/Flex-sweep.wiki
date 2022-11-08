@@ -16,6 +16,7 @@ To run your simulations from Flex-sweep, provide a config file that describes th
 A separate training array file with the specified parameter for each simulation will be made for each type (training_data/neutral_data/array_neutral.txt and training_data/sweep_data/array_sweep.txt). This information will be included in the training predictions, so can be used to investigate power and false positive rates under different parameter values. 
 
 This command takes the form:
+
 `singularity exec flex-sweep.sif python3 FlexSweep_simulate.py <outputDir> <config.txt> <numSims> <numChroms> (--numJobs <>) (--continue)`
 
 Arguments:
