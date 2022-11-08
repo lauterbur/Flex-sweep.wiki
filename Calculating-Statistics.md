@@ -16,4 +16,6 @@ Arguments:
 
 If you are providing your own training simulations, place them in \<outputDir\>/training_data/neutral_data and \<outputDir\>/training_data/sweep_data, named as neutral_data_*.out and sweep_data_*.out.
 
-Output statistics files will be in \<outputDir\>/training_data/neutral_data/stats and \<outputDir\>/training_data/sweep_data/stats. Output feature vector files will be in \<outputDir\>/fvs.
+Output:
++ A feature vector for each input simulation, in \<outputDir\>/fvs. If the arrays of simulation parameters were available at \<outputDir\>/training_data/neutral_data/array_neutral.txt and \<outputDir\>/training_data/sweep_data/array_sweep.txt, the feature vectors will include the parameter values corresponding to the simulation for each feature vector.
++ If `--keepStats`, statistics files for each simulation in \<outputDir\>/training_data/neutral_data/stats and \<outputDir\>/training_data/sweep_data/stats. Output feature vector files will be in \<outputDir\>/fvs.
