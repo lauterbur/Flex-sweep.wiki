@@ -18,7 +18,7 @@ Note: The number of chromosomes (100) should match what was used for simulating.
 
 3. **Training**
 
-`singularity exec train.sif python3 FlexSweep_train.py myOutputDir
+`singularity exec train.sif python3 FlexSweep_train.py myOutputDir`
 - Plot your training accuracy:
 `singularity exec flex-sweep.sif python3 FlexSweep_plot.py train ... `
 
