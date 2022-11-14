@@ -10,6 +10,9 @@
 
 - Note that Flex-sweep currently assumes diploid individuals.
 
+#### Run from Flex-sweep/flex-sweep directory with singularity container at https://zenodo.org/record/7313705#.Y3LQr77ML0p as
+`singularity exec flex-sweep python3 <flex-sweep command>`
+
 ### Flex-sweep creates an important directory structure within the output directory you specify. It is important that files created by Flex-sweep stay in these locations for subsequent steps. You can provide your own data, please see the appropriate section above for how to do so.
 ```
 outputDir
