@@ -1,3 +1,6 @@
+Run with singularity container at https://zenodo.org/record/7313705#.Y3LQr77ML0p as
+`singularity exec flex-sweep.sif python3 <flex-sweep command>`
+
 ## With an existing CNN model
 ### eg. see [Pre-trained models](https://github.com/lauterbur/Flex-sweep/wiki/Pre-trained-models)
 
