@@ -19,7 +19,7 @@ A separate training array file with the specified parameter for each simulation 
 
 This command takes the form:
 
-`singularity exec flex-sweep.sif python3 FlexSweep_simulate.py <outputDir> <config.txt> <numSims> <numChroms> (--numJobs <>) (--continue)`
+`singularity exec flex-sweep.sif python3 /FlexSweep_simulate.py <outputDir> <config.txt> <numSims> <numChroms> (--numJobs <>) (--continue)`
 
 Arguments:
 + **outputDir**: Provide the name of a directory in which to put all of the Flex-sweep files. Flex-sweep will make this directory in the working directory where you run the script, please do not give a full path. This is where Flex-sweep will look for everything in the subsequent steps.
