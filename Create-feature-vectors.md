@@ -2,7 +2,7 @@ To create the feature vectors provided to the convolutional neural network, 11 s
 
 The statistics calculation and feature vector creation step is as follows:
 
-`singularity exec flex-sweep.sif python3 FlexSweep_fv.py <outputDir> <numChroms> (--numJobs <>) (--continue) (--rMap) (--keepSims) (--keepStats) (--onlyFV)`
+`singularity exec flex-sweep.sif python3 /FlexSweep_fv.py <outputDir> <numChroms> (--numJobs <>) (--continue) (--rMap) (--keepSims) (--keepStats) (--onlyFV)`
 
 Arguments:
 + **outputDir**: This is where Flex-sweep will look for everything and create its files.
