@@ -1,9 +1,11 @@
-Plots can be generated for the results of the training or the results of a classification run.
+Plots can be generated for the results of the training or the results of a classification run. This requires the FlexSweep_plot.py script and cannot be run through the singularity container at this time. Dependencies are python3, R, and R libraries ggplot2, tidyverse, viridis, and yardstick.
 
 To generate a plot of the training history, ROC, and accuracy metrics, run:
 
-`TBD`
+python3 /mnt/FlexSweep_plot.py <outputdir> train
 
 To generate a plot of sweep probabilities across a classified region, run:
 
-`TBD`
+python3 /mnt/FlexSweep_plot.py <outputdir> classify --classifyName <nameForClassifiedData>
+
+(<outputdir> should be the top level directory for your training run, the same as the <outputdir> you provided to FlexSweep_train.py)
