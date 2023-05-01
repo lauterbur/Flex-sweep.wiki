@@ -1,6 +1,8 @@
-Flex-sweep is run with a singularity container, found at <dryad link>.
+Flex-sweep is run with a singularity container, found at [<dryad link>](https://zenodo.org/record/7313705#.Y3LQr77ML0p).
 
-Download the singularity container (flex-sweep.sif) and this repository to your local server or HPC, and run as:
-singularity exec flex-sweep.sif <your FlexSweep command line>
+Download the singularity container (flex-sweep.sif) to your local server or HPC, and run as:
+singularity exec flex-sweep.sif /<your FlexSweep command line>
+or
+apptainer exec flex-sweep.sif /<your FlexSweep command line>
 
-Currently FlexSweep should be run from within the flex-sweep directory.
+The FlexSweep scripts exist within the singularity container.
