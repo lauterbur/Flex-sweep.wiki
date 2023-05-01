@@ -2,7 +2,7 @@ Flex-sweep uses a convolutional neural network to classify neutral and sweep reg
 
 The training step is as follows:
 
-`singularity exec train.sif python3 FlexSweep_train.py <outputDir> (--fvLoc <path>) (--fvSplit 10000 80) (--continue)`
+`singularity exec train.sif python3 /FlexSweep_train.py <outputDir> (--fvLoc <path>) (--fvSplit 10000 80) (--continue)`
 
 Arguments:
 + **outputDir**: This is where Flex-sweep will look for everything and create its files.
