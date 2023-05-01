@@ -1,6 +1,6 @@
 Once you have created (or downloaded) a trained model, you can use it to classify new data. This command takes the form:
 
-`singularity exec train.sif python3 FlexSweep_classify.py <outputdir> <classifyName> (--hapmap <path.hap> <path.map> | --vcf <path.vcf>) (--keepWindows) (--keepStats) (--continue) (--modelLoc <path>) (--normLoc <path>) (--numJobs <val>) (--threshold 0.5) (--classifyOnly test/classification/fvs)`
+`singularity exec train.sif python3 /FlexSweep_classify.py <outputdir> <classifyName> (--hapmap <path.hap> <path.map> | --vcf <path.vcf>) (--keepWindows) (--keepStats) (--continue) (--modelLoc <path>) (--normLoc <path>) (--numJobs <val>) (--threshold 0.5) (--classifyOnly test/classification/fvs)`
 
 Arguments:
 + **outputDir**: The name of the directory with all of the Flex-sweep files. Flex-sweep will create a "classification" directory inside \<outputDir\> for the output from this step.
