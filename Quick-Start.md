@@ -1,12 +1,12 @@
-#### Run from Flex-sweep/flex-sweep directory with singularity container at https://zenodo.org/record/7313705#.Y3LQr77ML0p as
-`singularity exec flex-sweep.sif python3 <flex-sweep command>`
+#### Run from Flex-sweep/flex-sweep directory with singularity container at https://zenodo.org/record/7860595 as
+`singularity exec flex-sweep.sif python3 /<flex-sweep command>`
 
 ## With an existing CNN model
 ### eg. see [Pre-trained models](https://github.com/lauterbur/Flex-sweep/wiki/Pre-trained-models)
 
 To classify data using the pre-trained YRI model, download the yriModel and yriNormBins, then:
 
-`singularity exec train.sif python3 /FlexSweep_classify.py myOutputDir myData --hapmap mydata.hap mydata.map --modelLoc yriModel --normLoc yriNormBins`
+`singularity exec flex-sweep.sif python3 /FlexSweep_classify.py myOutputDir myData --hapmap mydata.hap mydata.map --modelLoc yriModel --normLoc yriNormBins`
 
 ## Training your own model
 1. **[Simulate training data](https://github.com/lauterbur/Flex-sweep/wiki/Simulation)**
@@ -21,12 +21,12 @@ Note: The number of chromosomes (100) should match what was used for simulating.
 
 3. **[Training](https://github.com/lauterbur/Flex-sweep/wiki/Training)**
 
-`singularity exec train.sif python3 /FlexSweep_train.py myOutputDir`
+`singularity exec flex-sweep.sif python3 /FlexSweep_train.py myOutputDir`
 - [Plot](https://github.com/lauterbur/Flex-sweep/wiki/Plotting) your training accuracy:
-`singularity exec flex-sweep.sif python3 /FlexSweep_plot.py train ... `
+`singularity exec flex-sweep.sif python3 /FlexSweep_plot.py outputDir train `
 
 4. **[Classification](https://github.com/lauterbur/Flex-sweep/wiki/Classification)**
 
-`singularity exec train.sif python3 /FlexSweep_classify.py myOutputDir myData --hapmap mydata.hap mydata.map`
+`singularity exec flex-sweep.sif python3 /FlexSweep_classify.py myOutputDir myData --hapmap mydata.hap mydata.map`
 - [Plot](https://github.com/lauterbur/Flex-sweep/wiki/Plotting) your classification results:
-`singularity exec flex-sweep.sif python3 /FlexSweep_plot.py classify ... `
+`singularity exec flex-sweep.sif python3 /FlexSweep_plot.py outputDir classify --classifyName nameClassifiedData`
