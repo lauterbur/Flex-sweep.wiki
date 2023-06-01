@@ -2,11 +2,11 @@ Plots can be generated for the results of the training or the results of a class
 
 To generate a plot of the training history, ROC, and accuracy metrics, run:
 
-python3 /mnt/FlexSweep_plot.py /<outputdir/> train
+`python3 FlexSweep_plot.py /<outputdir/> train`
 
 To generate a plot of sweep probabilities across a classified region, run:
 
-python3 /mnt/FlexSweep_plot.py /<outputdir/> classify --classifyName /<nameForClassifiedData/>
+`python3 FlexSweep_plot.py /<outputdir/> classify --classifyName /<nameForClassifiedData/>`
 
 Arguments:
 + **outputDir**: Provide the name of the top-level directory for your training run and/or models, should be the same as you provided to FlexSweep_train.py
