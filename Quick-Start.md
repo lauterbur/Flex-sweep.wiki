@@ -4,7 +4,7 @@
 ## With an existing CNN model
 ### eg. see [Pre-trained models](https://github.com/lauterbur/Flex-sweep/wiki/Pre-trained-models)
 
-To classify data using the pre-trained YRI model, download the yriModel and yriNormBins, then:
+To classify data using the pre-trained YRI model, download the yriModel from zenodo and download and unzip yriNormBins from github, then:
 
 `singularity exec flex-sweep.sif python3 /FlexSweep_classify.py myOutputDir myData --hapmap mydata.hap mydata.map --modelLoc yriModel --normLoc yriNormBins`
 
